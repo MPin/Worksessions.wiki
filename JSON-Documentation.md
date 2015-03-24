@@ -1,67 +1,68 @@
-JSON Documentation
+**JSON Documentation**
 
 We're going to need to keep track of multiple types of data, data and metadata. Data is the user inputted information like start time, event name, categorical tag, and event location. Metadata are all the data that we create based on the phone metric, e.g. posted time, posting location, number of views, etc. At the moment, these two types are combined together:
 
 Example code from 3/23:
-{
-    "place": "California Memorial Stadium", //User data
-    "latitude": 37.871189, //Metadata
-    "longitude": -122.250168, //Metadata
-    "tag":["tech", "computer", "startup", "hackathon"], //User data
-    "score": 100, //Metadata
-    "user":"u_102031", //Metadata
-    "comments":[
-      {
-        "user":"u_102011", //Metadata
-        "body":"So excited!", //Comment user data
-        "score": 34, //Metadata
-        "latitude": 37.871189, //Metadata
-        "longitude": -122.250168, //Metadata
-        "time_posted":{ //All metadata
-          "hour":0,
-          "min":0,
-          "second":0,
-          "day":10,
-          "month":8,
-          "year":2014,
-          "unix":1407398400
-          }
-      }
-    ],
-    
-    "time_posted": // All metadata
+
     {
-      "hour":0,
-      "min":0,
-      "second":0,
-      "day":8,
-      "month":8,
-      "year":2014,
-      "unix":1407398400
-    },
-    
-    "module":
-    {
-      "type":"event", //metadata
-      
-      "data":{
-        "title":"CalHacks", //user data
-        "description": "UC Berkeley's largest collegiate hackathon. Open to all teams. Visit http://www.calhacks.io/ to register.", //user data
-        "attendees": 10, //meta data
-        "duration":129600, //user data
-        "start_time": //user data
+      "place": "California Memorial Stadium", //User data
+      "latitude": 37.871189, //Metadata
+      "longitude": -122.250168, //Metadata
+      "tag":["tech", "computer", "startup", "hackathon"], //User data
+      "score": 100, //Metadata
+      "user":"u_102031", //Metadata
+      "comments":[
         {
-          "hour":0,
-          "min":0,
-          "second":0,
-          "day":3,
-          "month":10,
-          "year":2014,
-          "unix":1412319600
+          "user":"u_102011", //Metadata
+          "body":"So excited!", //Comment user data
+          "score": 34, //Metadata
+          "latitude": 37.871189, //Metadata
+          "longitude": -122.250168, //Metadata
+          "time_posted":{ //All metadata
+            "hour":0,
+            "min":0,
+            "second":0,
+            "day":10,
+            "month":8,
+            "year":2014,
+            "unix":1407398400
+            }
+        }
+      ],
+      
+      "time_posted": // All metadata
+      {
+        "hour":0,
+        "min":0,
+        "second":0,
+        "day":8,
+        "month":8,
+        "year":2014,
+        "unix":1407398400
+      },
+      
+      "module":
+      {
+        "type":"event", //metadata
+        
+        "data":{
+          "title":"CalHacks", //user data
+          "description": "UC Berkeley's largest collegiate hackathon. Open to all teams. Visit http://www.calhacks.io/ to register.", //user data
+          "attendees": 10, //meta data
+          "duration":129600, //user data
+          "start_time": //user data
+          {
+            "hour":0,
+            "min":0,
+            "second":0,
+            "day":3,
+            "month":10,
+            "year":2014,
+            "unix":1412319600
+          }
         }
       }
     }
-  }
 
 The Basic Pin: This is the highest level data abstraction. All pins should have at least all these datas. 
 
