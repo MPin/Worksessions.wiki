@@ -69,12 +69,19 @@ The Basic Pin: This is the highest level data abstraction. All pins should have 
 Variable listing:
 =================
 place - Describes the location of the event based on the human way of reading location (ie landmark, building, address, etc)
+
 latitude/longitude - Describes the location of the event based on the degree lat and long. These coordinates are determined by the event coordinator when they create the pin by placing it somewhere on the Google Maps.
+
 tag - Used to quickly categorize the event. Hoping to use statistical and mathematical analysis to show events that the user will most likely enjoy
+
 score - A way to keep track of how popular something is.
+
 user - An anonymous ID that is used by the server to identify the original poster
+
 comments - An array that contains a comment object
+
 time_posted - A time object which indicates the time something was posted (whether it's a comment or a pin)
+
 module - An abstract data type which has two properties, the "type" and "data"
     type - Describes what sort of module is used to contain the data. Depending on what type is, the data will be
            processed differently. 
