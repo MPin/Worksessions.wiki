@@ -83,9 +83,11 @@ comments - An array that contains a comment object
 time_posted - A time object which indicates the time something was posted (whether it's a comment or a pin)
 
 module - An abstract data type which has two properties, the "type" and "data"
-    type - Describes what sort of module is used to contain the data. Depending on what type is, the data will be
+    
+- type - Describes what sort of module is used to contain the data. Depending on what type is, the data will be
            processed differently. 
-    data - This is where the different types of pin come into play. How the data is organized in this module
+    
+- data - This is where the different types of pin come into play. How the data is organized in this module
            depends on the type of pin. Will go further into depth about each different type of module.
 
  
